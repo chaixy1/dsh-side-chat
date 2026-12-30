@@ -1,35 +1,35 @@
-# Side Chat · 侧边对话
+# Side Chat
 
-**选中一句话，在旁边追问。** 主对话继续原来的话题，右侧只留下这次追问和回答。
+**Select a phrase and ask about it in the sidebar.** Keep the main thread on topic; the sidebar shows just the follow-up conversation.
 
-[快速安装](#快速安装) · [使用方式](#使用方式) · [English](./README.en.md)
+[Install](#install) · [Usage](#usage) · [简体中文](./README.zh-CN.md)
 
-![操作示意：在主对话中选中「Add jitter」，在右侧追问为什么要随机延迟。](./docs/side-chat-overview.svg)
+![Example: select “Add jitter” in the main chat and ask why the delay should be randomized in the sidebar.](./docs/side-chat-overview.svg)
 
-## 使用方式
+## Usage
 
-- **问一句话**：选中回复中的文字，点击 **侧边追问**。选区会进入右侧输入框，作为可编辑草稿中的引用，不会自动发送。
-- **换个角度聊**：在主对话输入 `/side`，或从右侧栏 **＋ → 侧边对话** 打开。不用复制前文，直接提问就行。
-- **从某条回复接着问**：点击那条回复下方的分支按钮。它之后的主对话内容不会带入。
+- **Ask about a phrase:** Select text and choose **Ask in side chat**. The selection appears as a quote in your sidebar draft. Nothing is sent until you submit it.
+- **Explore a related question:** Type `/side` in the main conversation, or choose **＋ → Side chat** in the right sidebar.
+- **Branch at an earlier reply:** Use the branch button under that reply. Later messages are not included.
 
-## 快速安装
+## Install
 
 ```sh
 git clone https://github.com/chaixy1/dsh-side-chat.git
 ```
 
-在 DeepSeek Harness 中打开 **插件 → 添加插件**，选择刚克隆的 `dsh-side-chat` 文件夹并启用。无需 `npm install` 或构建；安装后请保留该文件夹。
+In DeepSeek Harness, open **Plugins → Add plugin**, select the cloned `dsh-side-chat` directory and enable it. No `npm install` or build step is needed. Keep the directory after installation.
 
-已在 **macOS · DSH Desktop 0.4.0-rc.1** 上使用，其他平台尚未完整验证。
+Used on **macOS · DSH Desktop 0.4.0-rc.1**. Other platforms have not been fully tested.
 
 <details>
-<summary><strong>上下文、费用与会话管理</strong></summary>
+<summary><strong>Context, usage costs and session management</strong></summary>
 
-- **上下文**：模型能读取分支创建时继承的主对话上下文，界面不重复展示这些消息。创建后，两边的新消息不会自动同步。
-- **模型和工作区**：侧边提问使用 DSH 配置的模型，可能产生独立费用。两个会话共享工作区，不提供文件系统隔离。
-- **会话管理**：已使用的旁路可以从会话面板重新打开；关闭未使用的旁路标签会触发自动归档。智能体也可以通过 `side_chat` 工具创建、列出或归档旁路。
-- **本地开发版**：如果安装过 `@local/side-chat`，请勿同时启用两份插件。
+- **Context:** The sidebar hides inherited messages, but the model can still use the main thread's context at the branch point. Later messages do not sync between sessions.
+- **Model and workspace:** A side chat uses your configured DSH model and may incur separate usage charges. The sessions share a workspace, not isolated filesystems.
+- **Sessions:** Reopen used side chats from the session panel. Closing an unused side tab archives it automatically. The `side_chat` agent tool can also create, list and archive side sessions.
+- **Local development copy:** Do not enable this plugin alongside the local `@local/side-chat` version.
 
 </details>
 
-这是 DeepSeek Harness 社区插件，非 DeepSeek 官方出品。
+A community plugin for DeepSeek Harness, not an official DeepSeek product.
