@@ -449,52 +449,12 @@ window.__ModuleLoader__.load({
 `
 
     // ── Crisp inline SVG glyphs (currentColor, theme-safe) ────────────────────
-    function GuideBubble({ size = 24, className }) {
+    function SideChatGlyph({ size = 16, className }) {
       return h('svg', { width: size, height: size, viewBox: '0 0 24 24',
         className, 'aria-hidden': true, fill: 'none', stroke: 'currentColor', strokeWidth: 1.7,
         strokeLinejoin: 'round' }, h('path', {
           d: 'M7 4h10a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-6l-5 3v-3.13A4 4 0 0 1 3 14V8a4 4 0 0 1 4-4Z',
         }))
-    }
-
-    function SideChatGlyph({ size = 16, className }) {
-      return h('svg', {
-        width: size,
-        height: size,
-        viewBox: '0 0 16 16',
-        fill: 'none',
-        className,
-        'aria-hidden': true,
-      },
-      h('rect', {
-        x: 1.75,
-        y: 2.25,
-        width: 12.5,
-        height: 11.5,
-        rx: 2.25,
-        stroke: 'currentColor',
-        strokeWidth: 1.3,
-      }),
-      h('line', {
-        x1: 9.25,
-        y1: 2.6,
-        x2: 9.25,
-        y2: 13.4,
-        stroke: 'currentColor',
-        strokeWidth: 1.25,
-      }),
-      h('path', {
-        d: 'M4.1 6.2H7.2M4.1 8.8H6.5',
-        stroke: 'currentColor',
-        strokeWidth: 1.2,
-        strokeLinecap: 'round',
-      }),
-      h('path', {
-        d: 'M11.15 6.45H12.45M11.15 8.85H12.15',
-        stroke: 'currentColor',
-        strokeWidth: 1.2,
-        strokeLinecap: 'round',
-      }))
     }
 
     function BranchGlyph({ size = 16, className }) {
@@ -1037,7 +997,7 @@ window.__ModuleLoader__.load({
             commandId: SHORTCUT_ID,
             title: () => t('guide.title'),
             description: () => t('guide.description'),
-            icon: GuideBubble,
+            icon: SideChatGlyph,
           }],
         }), 'local-side-chat: tab type')
 
@@ -1377,7 +1337,7 @@ window.__ModuleLoader__.load({
               onClick: handleWithContext,
             }),
             h('span', { className: 'lsc-guide-icon', 'aria-hidden': true },
-              h(GuideBubble, { size: description ? 24 : 20 })),
+              h(SideChatGlyph, { size: description ? 24 : 20 })),
             h('span', { className: 'lsc-guide-text' },
               h('span', { className: 'lsc-guide-title' }, busy ? translate('header.opening') : title),
               h('span', { className: 'lsc-guide-desc' }, translate('guide.ask')),
@@ -1437,7 +1397,7 @@ window.__ModuleLoader__.load({
                 })
               },
             },
-            h(GuideBubble, { size: 13 }),
+            h(SideChatGlyph, { size: 13 }),
             h('span', null, translate('selection.ask'))),
           )
         }
