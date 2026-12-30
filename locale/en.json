@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Side chat",
+    "description": "Open a side conversation in the right Sidebar without leaving the main conversation. It knows everything said in the main conversation, but the side tab shows only its own questions and answers instead of repeating the main transcript. Start one from the right Sidebar guide, the /side command, or Cmd+Alt+S (Ctrl+Alt+S on Windows and Linux). Manage active and past side chats in the Session panel; closing an unused side chat tab archives it automatically. Side chats make their own model calls; disabling the plugin hides the controls while leaving saved conversations intact.",
+    "detail": "docs/DETAIL.md"
+  }
+}

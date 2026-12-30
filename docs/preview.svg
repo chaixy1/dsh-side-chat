@@ -1,0 +1,94 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lsc-prev-bg" x1="32" y1="24" x2="608" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B" />
+      <stop offset="1" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="lsc-prev-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67C7FE" />
+      <stop offset="1" stop-color="#3F77D8" />
+    </linearGradient>
+    <linearGradient id="lsc-prev-teal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6AECB6" />
+      <stop offset="1" stop-color="#37A6B1" />
+    </linearGradient>
+  </defs>
+  <!-- Window frame -->
+  <rect x="32" y="24" width="576" height="312" rx="16" fill="url(#lsc-prev-bg)" stroke="#334155" stroke-width="1.5" />
+  <!-- Left main conversation column -->
+  <rect x="48" y="42" width="320" height="276" rx="10" fill="#162032" stroke="#293548" stroke-width="1" />
+  <!-- Header bar in main column -->
+  <line x1="48" y1="74" x2="368" y2="74" stroke="#293548" stroke-width="1" />
+  <rect x="64" y="54" width="96" height="8" rx="4" fill="#64748B" />
+  <!-- Header side-chat button highlight -->
+  <rect x="316" y="49" width="22" height="18" rx="5" fill="url(#lsc-prev-blue)" fill-opacity="0.24" stroke="#67C7FE" stroke-width="1.2" />
+  <rect x="321" y="54" width="6" height="8" rx="1.5" fill="#67C7FE" />
+  <rect x="329" y="54" width="4" height="8" rx="1.5" fill="#6AECB6" />
+  <rect x="344" y="53" width="12" height="10" rx="3" fill="#334155" />
+
+  <!-- Main conversation user message -->
+  <rect x="196" y="92" width="154" height="32" rx="10" fill="#24344D" />
+  <rect x="210" y="102" width="110" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.85" />
+  <rect x="210" y="112" width="76" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.7" />
+
+  <!-- Main conversation assistant message with highlighted selection -->
+  <rect x="66" y="138" width="244" height="72" rx="10" fill="#1D2B42" stroke="#334155" stroke-width="1" />
+  <rect x="80" y="152" width="184" height="5.5" rx="2.75" fill="#E2E8F0" fill-opacity="0.85" />
+  <!-- Highlighted span -->
+  <rect x="78" y="164" width="158" height="12" rx="3" fill="#67C7FE" fill-opacity="0.25" />
+  <rect x="80" y="167.5" width="150" height="5" rx="2.5" fill="#67C7FE" />
+  <rect x="80" y="183" width="196" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.7" />
+  <rect x="80" y="194" width="124" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.55" />
+
+  <!-- Floating selection pill -->
+  <rect x="186" y="131" width="96" height="22" rx="11" fill="#0F172A" stroke="#475569" stroke-width="1" />
+  <rect x="197" y="139.5" width="28" height="5" rx="2.5" fill="#94A3B8" />
+  <line x1="233" y1="136" x2="233" y2="148" stroke="#334155" stroke-width="1" />
+  <rect x="241" y="139.5" width="32" height="5" rx="2.5" fill="#6AECB6" />
+
+  <!-- Main composer -->
+  <rect x="66" y="264" width="284" height="38" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <rect x="80" y="279" width="120" height="6" rx="3" fill="#475569" />
+  <circle cx="332" cy="283" r="9" fill="url(#lsc-prev-blue)" />
+  <path d="M329 283H335M332 280L335 283L332 286" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Branch curve from main message to right sidebar -->
+  <path d="M310 170C342 170 350 112 384 112" stroke="url(#lsc-prev-teal)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 4" />
+  <circle cx="310" cy="170" r="4" fill="#67C7FE" />
+  <path d="M379 107L385 112L379 117" stroke="#6AECB6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Right Sidebar column -->
+  <rect x="384" y="42" width="208" height="276" rx="10" fill="#162032" stroke="#37A6B1" stroke-opacity="0.7" stroke-width="1.4" />
+  <!-- Right Sidebar tab strip -->
+  <line x1="384" y1="74" x2="592" y2="74" stroke="#293548" stroke-width="1" />
+  <!-- Active side chat tab -->
+  <rect x="394" y="49" width="94" height="20" rx="6" fill="#1E3346" stroke="#37A6B1" stroke-width="1" />
+  <circle cx="406" cy="59" r="3.5" fill="#6AECB6" />
+  <rect x="415" y="56.5" width="56" height="5" rx="2.5" fill="#E2E8F0" />
+  <!-- Second inactive tab -->
+  <rect x="494" y="51" width="60" height="16" rx="5" fill="#1C283C" />
+  <rect x="504" y="56.5" width="38" height="5" rx="2.5" fill="#64748B" />
+
+  <!-- Inherited context divider -->
+  <rect x="400" y="88" width="176" height="22" rx="6" fill="#1C2A3E" />
+  <rect x="412" y="96.5" width="108" height="5" rx="2.5" fill="#64748B" />
+
+  <!-- Side chat quoted follow-up -->
+  <rect x="434" y="122" width="142" height="44" rx="10" fill="#1E3A4C" stroke="#37A6B1" stroke-opacity="0.45" stroke-width="1" />
+  <rect x="444" y="131" width="2.5" height="11" rx="1.25" fill="#6AECB6" />
+  <rect x="452" y="134" width="88" height="4.5" rx="2.25" fill="#67C7FE" fill-opacity="0.85" />
+  <rect x="444" y="150" width="112" height="5" rx="2.5" fill="#E2E8F0" fill-opacity="0.9" />
+
+  <!-- Side chat assistant reply -->
+  <rect x="400" y="178" width="166" height="68" rx="10" fill="#1D2B42" stroke="#334155" stroke-width="1" />
+  <rect x="412" y="191" width="134" height="5" rx="2.5" fill="#E2E8F0" fill-opacity="0.85" />
+  <rect x="412" y="203" width="140" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.7" />
+  <rect x="412" y="215" width="118" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.65" />
+  <rect x="412" y="227" width="82" height="5" rx="2.5" fill="#6AECB6" fill-opacity="0.8" />
+
+  <!-- Side chat composer -->
+  <rect x="400" y="264" width="176" height="38" rx="10" fill="#0F172A" stroke="#37A6B1" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="412" y="279" width="96" height="6" rx="3" fill="#475569" />
+  <circle cx="558" cy="283" r="9" fill="url(#lsc-prev-teal)" />
+  <path d="M555 283H561M558 280L561 283L558 286" stroke="#0F172A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

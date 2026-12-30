@@ -1,0 +1,24 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lsc-icon-main" x1="7" y1="8" x2="23" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE" />
+      <stop offset="1" stop-color="#3F77D8" />
+    </linearGradient>
+    <linearGradient id="lsc-icon-side" x1="17" y1="13" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6AECB6" />
+      <stop offset="1" stop-color="#37A6B1" />
+    </linearGradient>
+    <mask id="lsc-icon-cutout">
+      <rect x="0" y="0" width="36" height="36" fill="#FFFFFF" />
+      <rect x="15.5" y="12.5" width="14" height="14" rx="4" fill="#000000" />
+    </mask>
+  </defs>
+  <g mask="url(#lsc-icon-cutout)">
+    <path d="M9.5 8.5H20.5C22.433 8.5 24 10.067 24 12V19C24 20.933 22.433 22.5 20.5 22.5H13.6L9.4 25.65C8.9 26.025 8.2 25.668 8.2 25.044V22.35C6.9 21.82 6 20.52 6 19V12C6 10.067 7.567 8.5 9.5 8.5Z" fill="url(#lsc-icon-main)" />
+    <rect x="9.5" y="13.2" width="10" height="1.9" rx="0.95" fill="#FFFFFF" fill-opacity="0.9" />
+    <rect x="9.5" y="16.9" width="6.5" height="1.9" rx="0.95" fill="#FFFFFF" fill-opacity="0.72" />
+  </g>
+  <path d="M19.8 14H26.7C28.523 14 30 15.477 30 17.3V22.7C30 24.523 28.523 26 26.7 26H26.5V28.35C26.5 28.94 25.82 29.27 25.35 28.91L21.6 26H19.8C17.977 26 16.5 24.523 16.5 22.7V17.3C16.5 15.477 17.977 14 19.8 14Z" fill="url(#lsc-icon-side)" />
+  <rect x="19.8" y="18.1" width="6.9" height="1.8" rx="0.9" fill="#FFFFFF" fill-opacity="0.92" />
+  <rect x="19.8" y="21.4" width="4.6" height="1.8" rx="0.9" fill="#FFFFFF" fill-opacity="0.74" />
+</svg>
