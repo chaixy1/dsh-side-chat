@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="title desc">
+  <title id="title">Side Chat — a question beside the conversation</title><desc id="desc">A phrase selected in the main chat is quoted in a separate follow-up thread.</desc>
+  <defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cbd7d2"/></pattern></defs>
+  <rect width="960" height="302" rx="16" fill="#edf3ef"/><rect width="960" height="302" rx="16" fill="url(#dots)"/>
+  <g font-family="system-ui, sans-serif">
+    <g transform="translate(35 30)"><rect width="493" height="239" rx="14" fill="#fff" stroke="#ccd9d2"/><text x="24" y="33" font-size="15" font-weight="650" fill="#324d46">01　Main chat</text><path d="M0 50h493" stroke="#e4eae6"/>
+      <rect x="205" y="69" width="264" height="38" rx="12" fill="#eef2f6"/><text x="223" y="94" font-size="16" fill="#253442">How should we retry a request?</text>
+      <text x="24" y="147" font-size="17" fill="#293937">Start with exponential backoff.</text><rect x="23" y="160" width="93" height="26" rx="4" fill="#c2ebd7"/><text x="26" y="179" font-size="17" fill="#173f35">Add jitter</text><text x="117" y="179" font-size="17" fill="#293937"> between attempts.</text>
+      <rect x="24" y="196" width="129" height="29" rx="14" fill="#203f36"/><text x="39" y="216" font-size="13" font-weight="600" fill="#fff">Ask in side chat</text></g>
+    <g transform="translate(550 30)"><rect width="375" height="239" rx="14" fill="#fafffc" stroke="#a6c9b8"/><g transform="translate(22 17)" fill="none" stroke="#297457" stroke-width="1.7"><path d="M4 1h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H8l-5 4v-4a3 3 0 0 1-2-3V4a3 3 0 0 1 3-3Z"/></g><text x="55" y="33" font-size="15" font-weight="650" fill="#285a47">02　Side chat</text><path d="M0 50h375" stroke="#dce8df"/>
+      <rect x="83" y="69" width="268" height="74" rx="12" fill="#e2f2e9"/><path d="M99 80v19" stroke="#40916b" stroke-width="3"/><text x="109" y="95" font-size="14" fill="#386152">Add jitter</text><text x="99" y="126" font-size="16" fill="#203c30">Why randomize the delay?</text>
+      <text x="24" y="181" font-size="17" fill="#293937">So clients don’t all retry</text><text x="24" y="207" font-size="17" fill="#293937">at the same time.</text></g>
+  </g>
+</svg>

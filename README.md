@@ -1,29 +1,35 @@
-# DSH Side Chat · 侧边对话
+# Side Chat · 侧边对话
 
-在 DeepSeek Harness 的右侧栏独立追问，不打断主对话。旁路会话默认继承**创建时**主对话已有的上下文，但右侧只展示旁路问答；之后两边的消息不会自动同步。
+**选中一句话，在旁边追问。** 主对话继续原来的话题，右侧只留下这次追问和回答。
 
-A community plugin for DeepSeek Harness. Ask follow-up questions in a separate sidebar session with the main conversation's context at the branch point, without repeating the main transcript in the sidebar.
+[快速安装](#快速安装) · [使用方式](#使用方式) · [English](./README.en.md)
 
-## 安装 / Install
+![操作示意：在主对话中选中「Add jitter」，在右侧追问为什么要随机延迟。](./docs/side-chat-overview.svg)
 
-已在 DeepSeek Harness Desktop `0.4.0-rc.1`（macOS）上开发和使用。未在其他系统上做完整验证。
+## 使用方式
+
+- **问一句话**：选中回复中的文字，点击 **侧边追问**。选区会进入右侧输入框，作为可编辑草稿中的引用，不会自动发送。
+- **换个角度聊**：在主对话输入 `/side`，或从右侧栏 **＋ → 侧边对话** 打开。不用复制前文，直接提问就行。
+- **从某条回复接着问**：点击那条回复下方的分支按钮。它之后的主对话内容不会带入。
+
+## 快速安装
 
 ```sh
 git clone https://github.com/chaixy1/dsh-side-chat.git
 ```
 
-在 DSH 的「插件 → 添加插件」中选择克隆后的 `dsh-side-chat` 目录，并启用插件。无需安装 npm 依赖，也无需单独构建。安装本地目录后请保留该目录。如果此前安装了 `@local/side-chat` 本地开发版，请勿同时启用两份插件。
+在 DeepSeek Harness 中打开 **插件 → 添加插件**，选择刚克隆的 `dsh-side-chat` 文件夹并启用。无需 `npm install` 或构建；安装后请保留该文件夹。
 
-In **Plugins → Add plugin**, select the cloned directory and enable it. Keep the directory after installation. No separate build or npm install is needed.
+已在 **macOS · DSH Desktop 0.4.0-rc.1** 上使用，其他平台尚未完整验证。
 
-## 使用 / Usage
+<details>
+<summary><strong>上下文、费用与会话管理</strong></summary>
 
-- 在主对话输入 `/side`，或在右侧栏「+」引导页选择「侧边对话」。
-- 选中一段文字，点「侧边追问」：选区会作为右侧输入框里的引用，不会自动发送。
-- 从特定位置追问：点击某条助手回复下的分支按钮。可以从会话面板重新打开之前用过的旁路。
+- **上下文**：模型能读取分支创建时继承的主对话上下文，界面不重复展示这些消息。创建后，两边的新消息不会自动同步。
+- **模型和工作区**：侧边提问使用 DSH 配置的模型，可能产生独立费用。两个会话共享工作区，不提供文件系统隔离。
+- **会话管理**：已使用的旁路可以从会话面板重新打开；关闭未使用的旁路标签会触发自动归档。智能体也可以通过 `side_chat` 工具创建、列出或归档旁路。
+- **本地开发版**：如果安装过 `@local/side-chat`，请勿同时启用两份插件。
 
-## 上下文与权限
+</details>
 
-界面隐藏继承的消息，**不代表模型看不到这些内容**。发送旁路问题时会使用 DSH 配置的模型，并可能产生独立的模型费用。旁路是一个新会话，但共享工作区，不是文件系统隔离环境。关闭未使用的旁路标签会触发自动归档；插件也提供 `side_chat` 工具用于创建、列出和归档旁路会话。
-
-本项目是社区插件，不是 DeepSeek 官方出品。
+这是 DeepSeek Harness 社区插件，非 DeepSeek 官方出品。
